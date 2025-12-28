@@ -1,0 +1,33 @@
+body {
+    background-color: hotpink;
+}
+
+.box {
+    position: relative;
+    height: 100vh;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.g,
+.t {
+    font-size: 30px;
+    padding: 10px 20px;
+    background-color: beige;
+}
+
+.g {
+    margin-right: 40px;
+    position: absolute;
+    top: 180px;
+    left: 35%;
+    background-color: beige;
+}
+
+#l {
+    position: absolute;
+    top: 180px;
+    left: 50%;
+    transform: translateX(-40%);
+    transition: top 0.8s ease, left 0.8s ease;
+}
